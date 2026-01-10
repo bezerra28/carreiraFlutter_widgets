@@ -1,10 +1,10 @@
 //importa os widgets principal do flutter
 import 'package:flutter/material.dart' ;
+import 'package:newprojv02/screens/ciclo_stateful_parent.dart';
+import 'package:newprojv02/screens/texteLuri.dart';
 //importa as telas de outros arquivos que serao usadas na navegação
 import 'package:newprojv02/screens/widgets_conteudo.dart';
 import 'package:newprojv02/screens/widgets_layout.dart';
-//importa o widgets personalizado para o titulo de secao
-import 'package:newprojv02/widgets/titulo_secao.dart';
 
 //função principal que executa o aplicativo flutter
 void main() {
@@ -38,15 +38,25 @@ class ListContents extends StatelessWidget{
   // Isso permite reaproveitar a mesma estrutura visual para diferentes seções.
   final List<CatalagoItem> secoes = [
     CatalagoItem(titulo: 'widgets de conteudo',
-     icone: Icons.text_fields,
+      icone: Icons.text_fields,
       descricao: 'exemplo de widgets basico como text, image, icon...',
-       destino: WidgetsConteudo(),
+      destino: WidgetsConteudo(),
         ),
-    CatalagoItem(titulo: 'widgets de layout',
-     icone: Icons.view_agenda,
+    CatalagoItem(titulo: 'texteLuri',
+      icone: Icons.view_agenda,
       descricao: 'exemplo / demonstração de padding, column, flexible..',
-       destino: WidgetsLayout(),
-        ),
+      destino: WidgetsLayout(),
+    ),
+    CatalagoItem(titulo: 'ciclo de vida stateful',
+      icone: Icons.sync,
+      descricao: 'entendendo os ciclos de vida de um stateful widget',
+      destino: CicloStateful_parent(),
+    ),
+    CatalagoItem(titulo: 'widgets de texte',
+      icone: Icons.sync,
+      descricao: 'esse eu mesmo criei para saber se aprendi',
+      destino: MeuWidgetsTexte(),
+    ),
   ];
 
   // Construtor padrão (recebe a key opcionalmente)
